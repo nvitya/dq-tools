@@ -10,4 +10,4 @@ install: all
 	install -m 755 dq-fromc $(DESTDIR)$(BINDIR)/dq-fromc
 
 clean:
-	rm -rf dq-fromc .dqcache
+	rm -rf dq-fromc .dqbuild
